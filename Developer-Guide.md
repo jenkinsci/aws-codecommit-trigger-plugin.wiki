@@ -1,4 +1,4 @@
-# Do a New Release
+## Do a Release
 [for Maintainer only]
 1. Check out the source code
 2. Run `mvn jgitflow:release-start jgitflow:release-finish`
